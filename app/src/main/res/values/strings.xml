@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Заметки</string>
+    <string name="note_text">Текст заметки</string>
+    <string name="bold">Жирный</string>
+    <string name="large_text">Крупный текст</string>
+    <string name="save_text">Сохранить</string>
+    <string name="open_text">Открыть</string>
+    <string name="file_saved">Файл сохранён</string>
+</resources>
